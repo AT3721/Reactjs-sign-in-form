@@ -1,0 +1,30 @@
+/* Khung bao ngoài toàn màn hình để căn giữa form */
+.signin-wrapper {
+  min-height: 100vh;
+  background-color: #f5f5f5;
+}
+
+/* Giới hạn chiều rộng biểu mẫu và căn giữa */
+.form-signin {
+  width: 100%;
+  max-width: 340px;
+  padding: 15px;
+  margin: auto;
+}
+
+/* Bo góc nối liền giữa ô Email và ô Password nếu cần */
+.form-signin .form-floating:focus-within {
+  z-index: 2;
+}
+
+.form-signin input[type="email"] {
+  margin-bottom: -1px;
+  border-bottom-right-radius: 0;
+  border-bottom-left-radius: 0;
+}
+
+.form-signin input[type="password"] {
+  margin-bottom: 10px;
+  border-top-left-radius: 0;
+  border-top-right-radius: 0;
+}
